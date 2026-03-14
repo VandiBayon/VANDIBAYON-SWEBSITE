@@ -1,0 +1,181 @@
+/* HOME PAGE */
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* HEADER */
+.header {
+  background-color: #003366;
+  color: white;
+  padding: 20px 0;
+}
+
+/* Center everything */
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;  /* THIS centers the whole block */
+  gap: 20px;
+}
+
+/* Logo */
+.school-logo {
+  width: 80px;
+  height: 80px;
+}
+
+/* Text beside logo */
+.school-text {
+  text-align: center;
+}
+
+/* School name */
+.school-name {
+  font-size: 26px;
+  text-align: center;
+}
+
+/* Location under school name */
+.location {
+  margin: 5px 0 0 0;
+  font-size: 16px;
+}
+.navbar {
+  background-color: #f4f4f4;
+  text-align: center;
+  padding: 10px;
+}
+
+.navbar a {
+  margin: 10px;
+  text-decoration: none;
+  color: #003366;
+  font-weight: bold;
+}
+/* HERO SECTION */
+.hero {
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url("IMAGES/WhatsApp\ Image\ 2026-02-20\ at\ 3.33.03\ PM.jpeg") center/cover;
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: blue;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+/* HOME ABOUT */
+.home-about {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+
+/* FEATURES */
+.features {
+  background-color: #f4f4f4;
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.feature-box {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+
+.feature-box div {
+  max-width: 250px;
+}
+.feature-box h3{
+ color: #003366;
+}
+
+/* STATS */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 60px;
+  padding: 40px 20px;
+  background-color: #003366;
+  color: white;
+  text-align: center;
+}
+
+
+
+/* FOOTER */
+
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+#topBtn {
+   position: fixed;
+   bottom: 20px;
+   right: 20px;
+   background-color: #002147;
+   color: white;
+   border: none;
+   padding: 10px 15px;
+   border-radius: 50%;
+   cursor: pointer;
+   font-size: 18px;
+   display: none;
+   z-index: 1000;
+   transition: 0.3s;
+}
+
+#topBtn:hover {
+   background-color: #ffcc00;
+   color: black;
+}
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+  body {
+    padding: 10px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navbar a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .gallery {
+    flex-direction: column;
+    align-items: center;
+  }
+.card {
+  flex: 1 1 100%;
+}
+}

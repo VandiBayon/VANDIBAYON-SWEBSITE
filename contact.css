@@ -1,0 +1,249 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* HEADER */
+.header {
+  background-color: #003366;
+  color: white;
+  padding: 20px 0;
+}
+
+/* Center everything */
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;  /* THIS centers the whole block */
+  gap: 20px;
+}
+
+/* Logo */
+.school-logo {
+  width: 80px;
+  height: 80px;
+}
+
+/* Text beside logo */
+.school-text {
+  text-align: center;
+}
+
+/* School name */
+.school-name {
+  font-size: 26px;
+  text-align: center;
+}
+
+/* Location under school name */
+.location {
+  margin: 5px 0 0 0;
+  font-size: 16px;
+}
+.navbar {
+  background-color: #f4f4f4;
+  text-align: center;
+  padding: 10px;
+}
+
+.navbar a {
+  margin: 10px;
+  text-decoration: none;
+  color: #003366;
+  font-weight: bold;
+}
+/* CONTACT HERO */
+.contact-hero {
+  background-image: url("IMAGES/Background.jpeg");
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+
+.contact-hero .overlay {
+  background: rgba(0, 0, 0, 0.6);
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+/* CONTACT WRAPPER */
+.contact-wrapper {
+  padding: 60px 20px;
+}
+
+.contact-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1100px;
+  margin: auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* CONTACT INFO */
+.contact-info h3 {
+  margin-bottom: 20px;
+  color: #003366;
+}
+
+.info-item {
+  margin-bottom: 20px;
+}
+
+.info-item h4 {
+  color: #003366;
+  margin-bottom: 5px;
+}
+
+/* CONTACT FORM */
+.contact-form {
+  flex: 1 1 300px;
+}
+
+.contact-form h3 {
+  margin-bottom: 20px;
+  color: #003366;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  outline: none;
+  border-color: #003366;
+}
+
+.contact-form button {
+  padding: 12px;
+  background: #003366;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #0055aa;
+}
+
+/* CTA SECTION */
+.contact-cta {
+  background: #003366;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.contact-cta h3 {
+  margin-bottom: 10px;
+  margin-top: -30px;
+}
+#topBtn {
+   position: fixed;
+   bottom: 20px;
+   right: 20px;
+   background-color: #002147;
+   color: white;
+   border: none;
+   padding: 10px 15px;
+   border-radius: 50%;
+   cursor: pointer;
+   font-size: 18px;
+   display: none;
+   z-index: 1000;
+   transition: 0.3s;
+}
+
+#topBtn:hover {
+   background-color: #ffcc00;
+   color: black;
+}
+/* FOOTER */
+
+footer {
+  background-color: #003366;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+#topBtn {
+   position: fixed;
+   bottom: 20px;
+   right: 20px;
+   background-color: #002147;
+   color: white;
+   border: none;
+   padding: 10px 15px;
+   border-radius: 50%;
+   cursor: pointer;
+   font-size: 18px;
+   display: none;
+   z-index: 1000;
+   transition: 0.3s;
+}
+
+#topBtn:hover {
+   background-color: #ffcc00;
+   color: black;
+}
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+  body {
+    padding: 10px;
+  }
+
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navbar a {
+    display: block;
+    margin: 10px 0;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .gallery {
+    flex-direction: column;
+    align-items: center;
+  }
+.card {
+  flex: 1 1 100%;
+}
+}
